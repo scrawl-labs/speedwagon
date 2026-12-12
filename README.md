@@ -240,4 +240,4 @@ Issues and PRs welcome — see the templates under `.github/ISSUE_TEMPLATE/`. Th
 
 ## License
 
-MIT — see [LICENSE](./LICENSE). Copyright (c) 2026 Yongtaek Lee.
+MIT — see [LICENSE](./LICENSE). Copyright (c) 2026 scrawl-labs.

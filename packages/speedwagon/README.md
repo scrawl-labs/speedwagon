@@ -37,4 +37,4 @@ runMcpServer({
 
 ## License
 
-MIT — Copyright (c) 2026 Yongtaek Lee.
+MIT — Copyright (c) 2026 scrawl-labs.
