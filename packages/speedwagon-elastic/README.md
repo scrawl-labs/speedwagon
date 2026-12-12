@@ -139,4 +139,4 @@ Use this to confirm whether the tool matched your real log schema or only the de
 
 ## License
 
-MIT — Copyright (c) 2026 Yongtaek Lee.
+MIT — Copyright (c) 2026 scrawl-labs.

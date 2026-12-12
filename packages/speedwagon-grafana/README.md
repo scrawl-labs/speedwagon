@@ -83,4 +83,4 @@ Add to `~/.mcp.json` or project-level `.mcp.json`:
 
 ## License
 
-MIT — Copyright (c) 2026 Yongtaek Lee.
+MIT — Copyright (c) 2026 scrawl-labs.
