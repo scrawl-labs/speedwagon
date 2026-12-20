@@ -34,15 +34,6 @@
     "speedwagon"
   ],
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/scrawl-labs/speedwagon.git",
-    "directory": "packages/speedwagon-mongodb"
-  },
-  "homepage": "https://github.com/scrawl-labs/speedwagon/tree/main/packages/speedwagon-mongodb#readme",
-  "bugs": {
-    "url": "https://github.com/scrawl-labs/speedwagon/issues"
-  },
   "publishConfig": {
     "access": "public"
   },
