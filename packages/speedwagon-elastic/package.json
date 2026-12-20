@@ -24,6 +24,15 @@
   },
   "keywords": ["mcp", "elastic", "elasticsearch", "logs", "errors", "speedwagon"],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scrawl-labs/speedwagon.git",
+    "directory": "packages/speedwagon-elastic"
+  },
+  "homepage": "https://github.com/scrawl-labs/speedwagon/tree/main/packages/speedwagon-elastic#readme",
+  "bugs": {
+    "url": "https://github.com/scrawl-labs/speedwagon/issues"
+  },
   "publishConfig": {
     "access": "public"
   }

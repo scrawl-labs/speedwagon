@@ -5,3 +5,4 @@ dist/
 .turbo/
 docs/
 .mcp.json
+packages/*/LICENSE
